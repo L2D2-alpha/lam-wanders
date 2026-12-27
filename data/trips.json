@@ -163,6 +163,41 @@
           ]
         }
       ]
+    },
+    {
+      "slug": "badlands-2020",
+      "title": "Badlands, South Dakota",
+      "startDate": "2020-09-25",
+      "endDate": "2020-09-25",
+      "summary": "A Covid trip to the Badlands, trying to get away from it all.",
+      "entries": [
+        {
+          "place": "Badlands National Park",
+          "area": "South Dakota",
+          "type": "national park / scenery",
+          "date": "2020-09-25",
+          "time": "2:14 PM",
+          "lat": 43.87219,
+          "lng": -102.24385,
+          "style": "ink",
+          "highlight": true,
+          "styledImage": "images/badlands-2020/badlands-national-park-styled-4.jpg",
+          "originalImage": "images/badlands-2020/badlands-national-park.jpg",
+          "text": "A Covid trip, trying to get away from it all. Out on the ridges of the Badlands, it felt like another planet.",
+          "photos": [
+            {
+              "src": "images/badlands-2020/badlands-national-park-styled-4.jpg",
+              "kind": "styled",
+              "alt": "Badlands National Park, ink drawing"
+            },
+            {
+              "src": "images/badlands-2020/badlands-national-park.jpg",
+              "kind": "original",
+              "alt": "Badlands National Park"
+            }
+          ]
+        }
+      ]
     }
   ]
 }
