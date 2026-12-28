@@ -5,7 +5,7 @@
       "title": "Around home",
       "kind": "group",
       "startDate": "2026-11-09",
-      "endDate": "2026-11-09",
+      "endDate": "2026-12-27",
       "entries": [
         {
           "place": "Mochi's nap",
@@ -26,6 +26,30 @@
               "src": "images/around-home/mochi-nap.jpg",
               "kind": "original",
               "alt": "Mochi, a small shaggy cream dog, curled up asleep on a green bench"
+            }
+          ]
+        },
+        {
+          "place": "Matt's Bar, Minneapolis",
+          "type": "restaurant/bar",
+          "date": "2026-12-27",
+          "time": "4:27 PM CT",
+          "lat": 44.93942,
+          "lng": -93.24751,
+          "style": "clay",
+          "styledImage": "images/around-home/matts-bar-styled-4.jpg",
+          "originalImage": "images/around-home/matts-bar.jpg",
+          "text": "If you've never burned your mouth on molten cheese, there is no better place to do it, plus the fries are perfect here. The inside feels like Grandpa's basement bar. It's one of those places that feels familiar, the food, the friends and the faces. My Minnesota roots show.",
+          "photos": [
+            {
+              "src": "images/around-home/matts-bar-styled-4.jpg",
+              "kind": "styled",
+              "alt": "Clay sculpture of Matt's Bar in Minneapolis"
+            },
+            {
+              "src": "images/around-home/matts-bar.jpg",
+              "kind": "original",
+              "alt": "Matt's Bar in Minneapolis"
             }
           ]
         }
