@@ -158,7 +158,7 @@
       "slug": "alaska-2024",
       "title": "Alaska",
       "startDate": "2024-02-18",
-      "endDate": "2024-02-18",
+      "endDate": "2024-02-21",
       "entries": [
         {
           "place": "North of Fairbanks",
@@ -184,6 +184,31 @@
               "src": "images/alaska-2024/north-of-fairbanks.jpg",
               "kind": "original",
               "alt": "North of Fairbanks"
+            }
+          ]
+        },
+        {
+          "place": "Matanuska Glacier area",
+          "area": "Alaska",
+          "type": "scenery",
+          "date": "2024-02-21",
+          "time": "10:50 AM AKST",
+          "lat": 61.77341,
+          "lng": -147.14019,
+          "style": "ink",
+          "styledImage": "images/alaska-2024/matanuska-glacier-styled-4.jpg",
+          "originalImage": "images/alaska-2024/matanuska-glacier.jpg",
+          "text": "Matanuska Glacier area, along the Glenn Highway. Bitter cold, epic light.",
+          "photos": [
+            {
+              "src": "images/alaska-2024/matanuska-glacier-styled-4.jpg",
+              "kind": "styled",
+              "alt": "Matanuska Glacier area, ink drawing of snowy mountain peaks"
+            },
+            {
+              "src": "images/alaska-2024/matanuska-glacier.jpg",
+              "kind": "original",
+              "alt": "Matanuska Glacier area"
             }
           ]
         }

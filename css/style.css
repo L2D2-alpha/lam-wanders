@@ -1092,3 +1092,26 @@ a.trip-card:hover, a.trip-card:focus-visible {
 @media (prefers-reduced-motion: reduce) {
   a.trip-card, .hl-card, .tile { transition: none; }
 }
+
+/* Show the full portrait artwork for the Matanuska Glacier area. */
+.tile-thumb img[src="images/alaska-2024/matanuska-glacier-styled-4.jpg"],
+.hl-thumb img[src="images/alaska-2024/matanuska-glacier-styled-4.jpg"] {
+  object-fit: contain;
+  object-position: center;
+  background: #f0eade;
+}
+.entry-preview:has(> img[src="images/alaska-2024/matanuska-glacier-styled-4.jpg"]) {
+  max-width: 360px;
+  margin-left: auto;
+  margin-right: auto;
+}
+.entry-preview img[src="images/alaska-2024/matanuska-glacier-styled-4.jpg"] {
+  width: 100%;
+  height: auto;
+  max-height: none;
+  object-fit: contain;
+}
+.tile:hover .tile-thumb img[src="images/alaska-2024/matanuska-glacier-styled-4.jpg"],
+.tile:focus-visible .tile-thumb img[src="images/alaska-2024/matanuska-glacier-styled-4.jpg"] {
+  transform: none;
+}
