@@ -119,6 +119,42 @@
       ]
     },
     {
+      "slug": "iceland-2024",
+      "title": "Iceland",
+      "startDate": "2024-11-09",
+      "endDate": "2024-11-09",
+      "summary": "Northern lights in Iceland.",
+      "entries": [
+        {
+          "id": "iceland-2024-2024-11-09-northern-lights-near-mosfellsheidi",
+          "place": "Northern lights near Mosfellsheiði",
+          "area": "Mosfellsheiði, Iceland",
+          "type": "scenery",
+          "date": "2024-11-09",
+          "time": "6:27 PM",
+          "lat": 64.1435625,
+          "lng": -21.4583125,
+          "style": "ink",
+          "highlight": true,
+          "styledImage": "images/iceland-2024/mosfellsheidi-styled-4.jpg",
+          "originalImage": "images/iceland-2024/mosfellsheidi.jpg",
+          "text": "Northern lights near Mosfellsheiði, about 30 minutes out of Reykjavik on the way to the Golden Circle. Jaw on the floor.",
+          "photos": [
+            {
+              "src": "images/iceland-2024/mosfellsheidi-styled-4.jpg",
+              "kind": "styled",
+              "alt": "Northern lights near Mosfellsheiði, colored ink drawing"
+            },
+            {
+              "src": "images/iceland-2024/mosfellsheidi.jpg",
+              "kind": "original",
+              "alt": "Northern lights near Mosfellsheiði"
+            }
+          ]
+        }
+      ]
+    },
+    {
       "slug": "alaska-2024",
       "title": "Alaska",
       "startDate": "2024-02-18",
