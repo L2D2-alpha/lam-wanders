@@ -1,6 +1,41 @@
 {
   "trips": [
     {
+      "slug": "korea-japan-2027",
+      "title": "Korea & Japan",
+      "startDate": "2027-01-02",
+      "endDate": "2027-01-02",
+      "summary": "Korea and Japan, starting in Seoul.",
+      "entries": [
+        {
+          "place": "Insa Dodam",
+          "area": "Seoul, South Korea",
+          "type": "restaurant",
+          "date": "2027-01-02",
+          "time": "6:44 PM KST",
+          "lat": 37.575056,
+          "lng": 126.984161,
+          "style": "clay",
+          "highlight": true,
+          "styledImage": "images/korea-japan-2027/insa-dodam-styled-4.jpg",
+          "originalImage": "images/korea-japan-2027/insa-dodam.jpg",
+          "text": "First meal in Korea, and after 14 hours in flight this was amazing. Crispy beef bulgogi, boiling tofu and mushroom soup, braised pork galbi and a crispy minari pancake.",
+          "photos": [
+            {
+              "src": "images/korea-japan-2027/insa-dodam-styled-4.jpg",
+              "kind": "styled",
+              "alt": "Clay sculpture of Korean dishes at Insa Dodam, Seoul"
+            },
+            {
+              "src": "images/korea-japan-2027/insa-dodam.jpg",
+              "kind": "original",
+              "alt": "Korean dishes at Insa Dodam, Seoul"
+            }
+          ]
+        }
+      ]
+    },
+    {
       "slug": "around-home",
       "title": "Around home",
       "kind": "group",
